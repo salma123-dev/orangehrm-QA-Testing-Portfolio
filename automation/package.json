@@ -1,0 +1,18 @@
+{
+  "name": "orangehrm-qa-portfolio",
+  "version": "1.0.0",
+  "description": "Manual and automated regression testing project for OrangeHRM",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:sprint1": "cypress run --spec \"cypress/e2e/Sprint 1-Authentication & User Management/**/*.cy.js\"",
+    "test": "npm run cy:run"
+  },
+  "keywords": [],
+  "author": "Salma Saadraoui",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.20.1"
+  }
+}

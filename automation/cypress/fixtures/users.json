@@ -1,0 +1,26 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+
+  "invalidUsername": {
+    "username": "Admin1",
+    "password": "admin123"
+  },
+
+  "invalidPassword": {
+    "username": "Admin",
+    "password": "admin122"
+  },
+
+  "emptyUsername": {
+    "username": "",
+    "password": "admin123"
+  },
+
+  "emptyPassword": {
+    "username": "Admin",
+    "password": ""
+  }
+}
