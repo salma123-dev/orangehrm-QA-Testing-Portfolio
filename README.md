@@ -1,10 +1,10 @@
-# OrangeHRM QA — Sprint 1
+# OrangeHRM QA — Sprints 1 & 2
 
 ![OrangeHRM login page](docs/images/orangehrm-login.png)
 
-Tests fonctionnels et end-to-end du parcours d’authentification et de la gestion des utilisateurs sur [OrangeHRM Open Source](https://opensource-demo.orangehrmlive.com/).
+Tests fonctionnels et end-to-end des parcours d’authentification, de gestion des utilisateurs et de gestion des employés sur [OrangeHRM Open Source](https://opensource-demo.orangehrmlive.com/).
 
-Ce dépôt rassemble le travail du premier sprint : préparation des cas de test, exécution manuelle et automatisation des scénarios de non-régression avec Cypress.
+Ce dépôt rassemble le travail des deux premiers sprints : préparation des cas de test, exécution manuelle et automatisation des scénarios de non-régression avec Cypress.
 
 Le code est organisé pour éviter les répétitions : la connexion est centralisée dans une commande Cypress, les identifiants sont stockés dans une fixture et la session administrateur est réutilisée avec `cy.session()`. Les sélecteurs privilégient les attributs stables et le contexte des champs plutôt que la structure visuelle complète de la page. Les temporisations fixes sont évitées au profit d’assertions sur l’état attendu.
 
@@ -17,18 +17,23 @@ Le code est organisé pour éviter les répétitions : la connexion est centrali
 | Déconnexion | Fin de session et protection des pages après retour arrière |
 | Utilisateurs | Recherche par nom, rôle et statut |
 | Création d’un utilisateur | Création avec des données valides |
+| Employés | Recherche par identifiant et réinitialisation des filtres |
+| Dossier employé | Création, consultation, modification et suppression |
+| Données employé | Validation des champs obligatoires et des identifiants uniques |
 
-La suite contient **21 tests Cypress** répartis dans cinq fichiers de spécification.
+La suite contient **34 tests Cypress** répartis dans huit fichiers de spécification.
 
 ## Livrables
 
-Les documents de test manuel sont disponibles dans [`manual/Sprint 1-Authentication & User Management`](manual/Sprint%201-Authentication%20&%20User%20Management/) :
+Chaque sprint contient les User Stories, les cas de test et le rapport d’exécution :
 
-- User Stories
-- Cas de test
-- Rapport d’exécution
+- [`Sprint 1 — Authentication & User Management`](manual/Sprint%201-Authentication%20&%20User%20Management/)
+- [`Sprint 2 — PIM & Employee Management`](manual/Sprint%202-PIM%20&%20Employee%20Management/)
 
-Les scénarios automatisés se trouvent dans [`automation/cypress/e2e/Sprint 1-Authentication & User Management`](automation/cypress/e2e/Sprint%201-Authentication%20&%20User%20Management/).
+Les scénarios automatisés suivent la même organisation :
+
+- [`Sprint 1 — Authentication & User Management`](automation/cypress/e2e/Sprint%201-Authentication%20&%20User%20Management/)
+- [`Sprint 2 — PIM & Employee Management`](automation/cypress/e2e/Sprint%202-PIM%20&%20Employee%20Management/)
 
 ## Stack
 
@@ -42,10 +47,12 @@ Les scénarios automatisés se trouvent dans [`automation/cypress/e2e/Sprint 1-A
 ```text
 .
 ├── manual/
-│   └── Sprint 1-Authentication & User Management/
+│   ├── Sprint 1-Authentication & User Management/
+│   └── Sprint 2-PIM & Employee Management/
 ├── automation/
 │   ├── cypress/e2e/
-│   │   └── Sprint 1-Authentication & User Management/
+│   │   ├── Sprint 1-Authentication & User Management/
+│   │   └── Sprint 2-PIM & Employee Management/
 │   ├── cypress/fixtures/
 │   ├── cypress/support/
 │   ├── cypress.config.js
