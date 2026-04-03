@@ -7,6 +7,7 @@
     "cy:run": "cypress run",
     "cy:sprint1": "cypress run --spec \"cypress/e2e/Sprint 1-Authentication & User Management/**/*.cy.js\"",
     "cy:sprint2": "cypress run --spec \"cypress/e2e/Sprint 2-PIM & Employee Management/**/*.cy.js\"",
+    "cy:sprint3": "cypress run --spec \"cypress/e2e/Sprint 3-Leave Management/**/*.cy.js\"",
     "test": "npm run cy:run"
   },
   "keywords": [],
